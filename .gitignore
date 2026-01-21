@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+cysword_env/
+env/
+venv/
+ENV/
+
+# Logging
+*.log
+logs/
+
+# Local configuration
+.env
+.flaskenv
+cline_mcp_settings.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific temporary files
+audit_script.py
+audited_tools.txt
+temp_*
+*.tmp
